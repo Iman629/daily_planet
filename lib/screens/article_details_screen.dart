@@ -15,7 +15,6 @@ class _ArticleDetailsScreenState extends State<ArticleDetailsScreen> {
   @override
   void initState() {
     super.initState();
-    // Enable hybrid composition for Android (WebView fix)
   }
 
   @override

@@ -9,7 +9,7 @@ class FirebaseService {
         .collection('users')
         .doc(userId)
         .collection('saved_articles')
-        .doc(article.title); // Using title as ID - consider a better unique ID
+        .doc(article.title);
 
     await docRef.set({
       'title': article.title,

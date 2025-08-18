@@ -28,8 +28,6 @@ class _LoginScreenState extends State<LoginScreen> {
         email: _emailController.text.trim(),
         password: _passwordController.text.trim(),
       );
-
-      // No need to navigate explicitly, auth state will update and show HomeScreen
     } on FirebaseAuthException catch (e) {
       setState(() {
         _error = e.message;
